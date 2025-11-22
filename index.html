@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Objects Practice - 20 Exercises</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>JavaScript Objects Practice - 20 Exercises</h1>
+        
+        <!-- Exercise 1: Display Student Info -->
+        <section class="exercise">
+            <h2>1. Display Student Info</h2>
+            <div id="student-table"></div>
+        </section>
+
+        <!-- Exercise 2: Find Top Scorer -->
+        <section class="exercise">
+            <h2>2. Find Top Scorer</h2>
+            <div id="top-scorer"></div>
+        </section>
+
+        <!-- Exercise 3: Filter Products by Price Range -->
+        <section class="exercise">
+            <h2>3. Filter Products by Price Range</h2>
+            <div class="controls">
+                <input type="number" id="min-price" placeholder="Min Price" value="0">
+                <input type="number" id="max-price" placeholder="Max Price" value="1000">
+                <button onclick="filterProducts()">Filter</button>
+            </div>
+            <div id="filtered-products"></div>
+        </section>
+
+        <!-- Exercise 4: Count Word Frequencies -->
+        <section class="exercise">
+            <h2>4. Count Word Frequencies</h2>
+            <textarea id="text-input" placeholder="Enter text here...">The quick brown fox jumps over the lazy dog. The dog was very lazy.</textarea>
+            <button onclick="countWords()">Count Words</button>
+            <div id="word-frequencies"></div>
+        </section>
+
+        <!-- Exercise 5: Group Users by Role -->
+        <section class="exercise">
+            <h2>5. Group Users by Role</h2>
+            <div id="grouped-users"></div>
+        </section>
+
+        <!-- Exercise 6: Sort Products by Price -->
+        <section class="exercise">
+            <h2>6. Sort Products by Price</h2>
+            <button onclick="sortProducts('asc')">Sort Ascending</button>
+            <button onclick="sortProducts('desc')">Sort Descending</button>
+            <div id="sorted-products"></div>
+        </section>
+
+        <!-- Exercise 7: Dynamic Form Inputs to Object -->
+        <section class="exercise">
+            <h2>7. Dynamic Form Inputs to Object</h2>
+            <form id="user-form" onsubmit="handleFormSubmit(event)">
+                <input type="text" id="form-name" placeholder="Name" required>
+                <input type="email" id="form-email" placeholder="Email" required>
+                <input type="number" id="form-age" placeholder="Age" required>
+                <button type="submit">Submit</button>
+            </form>
+            <div id="form-result"></div>
+        </section>
+
+        <!-- Exercise 8: Render Nested Object Data -->
+        <section class="exercise">
+            <h2>8. Render Nested Object Data</h2>
+            <div id="nested-object"></div>
+        </section>
+
+        <!-- Exercise 9: Calculate Cart Total -->
+        <section class="exercise">
+            <h2>9. Calculate Cart Total</h2>
+            <div id="cart-items"></div>
+            <div id="cart-total"></div>
+        </section>
+
+        <!-- Exercise 10: Checkbox Filter -->
+        <section class="exercise">
+            <h2>10. Checkbox Filter</h2>
+            <div class="checkboxes">
+                <label><input type="checkbox" value="Fruits" checked onchange="filterByCategory()"> Fruits</label>
+                <label><input type="checkbox" value="Vegetables" checked onchange="filterByCategory()"> Vegetables</label>
+                <label><input type="checkbox" value="Dairy" checked onchange="filterByCategory()"> Dairy</label>
+            </div>
+            <div id="filtered-items"></div>
+        </section>
+
+        <!-- Exercise 11: Live Search List -->
+        <section class="exercise">
+            <h2>11. Live Search List</h2>
+            <input type="text" id="search-input" placeholder="Search..." oninput="liveSearch()">
+            <div id="search-results"></div>
+        </section>
+
+        <!-- Exercise 12: To-Do App with Object Tasks -->
+        <section class="exercise">
+            <h2>12. To-Do App with Object Tasks</h2>
+            <input type="text" id="todo-input" placeholder="Add a task...">
+            <button onclick="addTodo()">Add Todo</button>
+            <div id="todo-list"></div>
+        </section>
+
+        <!-- Exercise 13: Form to Object Array -->
+        <section class="exercise">
+            <h2>13. Form to Object Array</h2>
+            <form id="entry-form" onsubmit="addEntry(event)">
+                <input type="text" id="entry-name" placeholder="Name" required>
+                <input type="text" id="entry-email" placeholder="Email" required>
+                <button type="submit">Add Entry</button>
+            </form>
+            <div id="entries-list"></div>
+        </section>
+
+        <!-- Exercise 14: Edit Object in List -->
+        <section class="exercise">
+            <h2>14. Edit Object in List</h2>
+            <div id="editable-users"></div>
+        </section>
+
+        <!-- Exercise 15: Dynamic Table Generator -->
+        <section class="exercise">
+            <h2>15. Dynamic Table Generator</h2>
+            <div id="dynamic-table"></div>
+        </section>
+
+        <!-- Exercise 16: Frequency of Characters -->
+        <section class="exercise">
+            <h2>16. Frequency of Characters</h2>
+            <input type="text" id="char-input" placeholder="Enter text..." value="hello world" oninput="countCharacters()">
+            <div id="char-frequencies"></div>
+        </section>
+
+        <!-- Exercise 17: Nested Category Display -->
+        <section class="exercise">
+            <h2>17. Nested Category Display</h2>
+            <div id="nested-categories"></div>
+        </section>
+
+        <!-- Exercise 18: Sort by Multiple Properties -->
+        <section class="exercise">
+            <h2>18. Sort by Multiple Properties</h2>
+            <button onclick="sortByMultiple()">Sort by Grade then Name</button>
+            <div id="multi-sorted"></div>
+        </section>
+
+        <!-- Exercise 19: Search and Highlight -->
+        <section class="exercise">
+            <h2>19. Search and Highlight</h2>
+            <input type="text" id="highlight-search" placeholder="Search text..." oninput="highlightText()">
+            <div id="paragraphs-container"></div>
+        </section>
+
+        <!-- Exercise 20: Custom Dropdown from Object Data -->
+        <section class="exercise">
+            <h2>20. Custom Dropdown from Object Data</h2>
+            <select id="country-dropdown" onchange="showCountryDetails()">
+                <option value="">Select a country</option>
+            </select>
+            <div id="country-details"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
